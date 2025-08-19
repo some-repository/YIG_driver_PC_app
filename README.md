@@ -1,0 +1,1 @@
+This is a PyQt GUI application for the YIG driver control (which is a digitally-controlled dual-channel current source). The MCU software for the YIG driver can be found here: https://github.com/some-repository/YIG_driver
